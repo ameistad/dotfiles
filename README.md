@@ -50,7 +50,7 @@ differences are handled inside the modules, not by separate installs.
 - **History** is shared between sessions, deduplicated, and 50k entries deep.
 - Completion dumps and caches live in `~/.cache/zsh/`. After adding a new completion file,
   run `rm ~/.cache/zsh/zcompdump*` once so it gets picked up.
-- `fzf --zsh` and `zoxide init zsh` output is cached in `~/.cache/zsh/init-*.zsh` and
+- `fzf --zsh`, `zoxide init zsh` and `direnv hook zsh` output is cached in `~/.cache/zsh/init-*.zsh` and
   regenerated when the binary changes (see `zsh/config/init-cache.zsh`). Delete the file to
   force a refresh, for example after changing `_ZO_*` settings.
 
@@ -185,7 +185,7 @@ Only `zsh` and `git` are required. Everything else is optional and detected at r
 - `eza`
 - `zsh-syntax-highlighting` (sourced at the end of `.zshrc`)
 - `ripgrep` (used by Neovim's picker)
-- `zoxide`, `lazygit`, `gh`
+- `zoxide`, `lazygit`, `gh`, `direnv` (loads a repository's `.envrc` on cd, after `direnv allow`)
 - A Nerd Font on the desktop machine for Neovim and the terminal configs
 
 ### Current tool versions on Linux servers
