@@ -12,3 +12,8 @@ function cx() {
   _agent_title codex
   codex --dangerously-bypass-approvals-and-sandbox "$@"
 }
+
+function ag() {
+  _agent_title antigravity
+  agy --dangerously-skip-permissions "$@"
+}
