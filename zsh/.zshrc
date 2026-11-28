@@ -70,3 +70,7 @@ do
   [[ -r $_zsh_hl ]] && { source $_zsh_hl; break }
 done
 unset _zsh_hl
+
+
+# Added by Antigravity CLI installer
+export PATH="/Users/andreas/.local/bin:$PATH"
